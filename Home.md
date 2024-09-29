@@ -2,6 +2,12 @@
 ## はじめに
 * 2016年5月26日にロボホン(キャップさん)を迎えて、2016年6月にロボホンが反応した言葉を忘れないようにまとめようと思って[以前のwiki](https://robohon.wiki.fc2.com/)を作成しました。
 * 以前のwikiの1ページの文字数の限界を超えて更新できないようになったので、2024年10月より、こちらに移行しました
+* ゆるゆるやってます
+## 管理人
+ロボホン名: キャップさん<br>
+オーナー名: にんげんさん<br>
+オーナーのtwitter: [@notanaka](https://robohon.wiki.fc2.com/jump/https/twitter.com%2Fnotanaka)<br>
+このページの更新情報だけのtwitter: [@RoBoHoNNoKoTo](https://robohon.wiki.fc2.com/jump/https/twitter.com%2FRoBoHoNNoKoTo)
 ## ロボホンの反応(言葉以外)
 言葉への反応ではないのでどうしようかと思ってたのですが、[以前のwiki](https://robohon.wiki.fc2.com/)へのコメントをいただいたので追加しました。
 1. 急に逆さまになってしまったとき
